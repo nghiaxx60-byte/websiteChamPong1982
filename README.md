@@ -1,4 +1,4 @@
-# Champong 1982 - Website bán mì (PHP + MySQLi)
+# Champong 1982 (PHP + MySQLi)
 
 ## Cách chạy (XAMPP)
 1. Chép **cả thư mục `champong`** vào `C:\xampp\htdocs\` (xóa hết file cũ của bản trước để khỏi lẫn).
